@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Save, organize and manage your favorite website links with Bookmark Saver.">
+    <title>Bookmark Saver | Your Links, Organized</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-icon">🔖</span>
+            <span>Bookmark<span class="brand-blue">Saver</span></span>
+        </div>
+        <span class="header-label">Your personal link manager</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">YOUR DIGITAL LIBRARY</p>
+            <h1>Keep your favorite links <span>in one place.</span></h1>
+            <p class="hero-description">
+                Save interesting websites, organize useful resources
+                and access your favorite links whenever you need them.
+            </p>
+        </section>
+
+        <section class="add-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Add a new bookmark</h2>
+                    <p>Save a website you don't want to lose.</p>
+                </div>
+            </div>
+
+            <form id="bookmarkForm">
+                <div class="form-group">
+                    <label for="title">Website title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="e.g. Google, GitHub, YouTube"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="url">Website URL</label>
+                    <input
+                        type="text"
+                        id="url"
+                        placeholder="https://example.com"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="addButton">
+                    + Add Bookmark
+                </button>
+            </form>
+
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="bookmarks-section">
+            <div class="bookmarks-header">
+                <div>
+                    <h2>Your Bookmarks</h2>
+                    <p>All your saved websites in one place.</p>
+                </div>
+
+                <div class="bookmark-count">
+                    <span id="bookmarkCount">0</span> Saved
+                </div>
+            </div>
+
+            <div id="bookmarkList" class="bookmark-grid">
+                <!-- Bookmark cards appear here -->
+            </div>
+
+            <div id="emptyState" class="empty-state">
+                <div class="empty-icon">🔖</div>
+                <h3>No bookmarks yet</h3>
+                <p>Your saved websites will appear here.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built with HTML, CSS, JavaScript & Express.js.</p>
+        <p>TXON Full Stack Development Internship | Week 03</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
